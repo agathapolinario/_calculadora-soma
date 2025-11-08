@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Somando Números</title>
+
+</head>
+<body>
+    <h1> Somando Valores</h1>
+    <!--caixas onde o usuario digita os números-->
+    <input type="number" id="texto1">+
+    <input type="number" id="texto2">
+    <!---botao que chama a função somar quando clicado-->
+    <input type="button" value="Somar" onclick="somar()">
+    <!--local onde o resultado sera mostrado-->
+    <div id="res"> Resultado</div>
+    <script>
+        function somar () {
+            // pegando os inputs do html e guardando em variáveis
+            let n1 = document.getElementById('texto1');
+            let n2 = document.getElementById("texto2");
+            let res = document.getElementById("res");
+            //convertendo os valores dos inputs de texto para número
+            let numb1 = Number(n1.value);
+            let numb2 = Number(n2.value);
+            // realizando a soma dos números
+            let s = numb1 + numb2
+            //mostrando o resultado na tela
+            res.innerHTML = ` A soma entre ${numb1} e ${numb2} é igual a ${s}`
+        }
+    </script>
+</body>
+</html>
